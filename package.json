@@ -1,0 +1,25 @@
+{
+  "name": "playwright_project_ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js tests/features/login.feature --require ts-node/register --require playwright-utils/fixture.ts --require tests/step-definitions/login.steps.ts",
+    "test:login": "cucumber-js tests/features/login.feature --require ts-node/register --require playwright-utils/fixture.ts --require tests/step-definitions/login.steps.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
+    "playwright": "^1.66.1",
+    "playwright-bdd": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

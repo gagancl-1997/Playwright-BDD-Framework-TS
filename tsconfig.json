@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "strict": true,
+    // "baseUrl": ".",
+    // "paths": { "@app/*": ["src/app/*"] },
+    // "outDir": "dist",
+    "types": ["node"],
+    "esModuleInterop": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}

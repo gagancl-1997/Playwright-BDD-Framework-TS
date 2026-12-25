@@ -1,0 +1,171 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-feature;successful-login-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 11,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 871598500
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 8155707199
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 940427099
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters \"Admin\" and \"admin123\"",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1173488999
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks the login button",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2075955099
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user should be redirected to the dashboard page",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 391433900
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-feature;successful-login-with-valid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 12,
+        "name": "Successful login with valid credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 910560300
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 14115955500
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 945496100
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters \"InvalidUser\" and \"invalidPass\"",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 873853699
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user clicks the login button",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1278191699
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user should be redirected to the dashboard page",
+            "match": {
+              "location": "tests\\step-definitions\\login.steps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 302317199
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-feature",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Feature",
+    "tags": [],
+    "uri": "tests\\features\\login.feature"
+  }
+]
