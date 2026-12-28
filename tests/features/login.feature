@@ -11,7 +11,7 @@ Feature: Login Feature
       | Admin       | admin123    |
       | InvalidUser | invalidPass |
 
-#   Scenario: Verify login functionality
-#     Given user is on the login page
-#     When user enters "<username>" and "<password>"
-#     Then user clicks the login button
+  Scenario: Verify login functionality
+    Given user is on the login page
+    When user enters "<username>" and "<password>"
+    Then user clicks the login button
