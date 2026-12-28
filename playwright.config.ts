@@ -30,7 +30,17 @@ retries: 2,
   globalTimeout: 60 * 60 * 1000,
 
   // Reporter to use
-  reporter: 'html',
+ reporter: [
+    ['list'],                           // Detailed console output
+    //['line'],                         // One-line progress output
+    //['dot'],                          // Minimal console output
+    ['html', { open: 'never', outputFolder: 'reports' }],        // HTML Report
+    //['json', { outputFile: 'reports/results.json' }], // JSON Report
+    ['junit', { outputFile: 'reports/results.xml' }],  // JUnit XML Report
+    // ['./utils/CustomReporter.ts'], // Custom reporter
+    ['allure-playwright', { outputFolder: 'allure-results' }],  // Allure Report
+   
+  ],
 
   use: {
     // Base URL to use in actions like `await page.goto('/')`.

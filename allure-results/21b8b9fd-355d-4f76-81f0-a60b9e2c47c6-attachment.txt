@@ -1,0 +1,3 @@
+[INFO]: Attempting to log in with username: validUser
+[INFO]: Login button clicked for username: validUser
+[INFO]: Login button clicked
