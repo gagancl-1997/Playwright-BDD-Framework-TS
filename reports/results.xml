@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="16.071245">
+<testsuite name="e2e-testing\loginTest.spec.ts" timestamp="2026-12-28T17:14:44.727Z" hostname="chromium" tests="1" failures="0" skipped="0" time="13.059" errors="0">
+<testcase name="Login Tests {tag:[@e2e]}" classname="e2e-testing\loginTest.spec.ts" time="13.059">
+<system-out>
+<![CDATA[[INFO]: Attempting to log in with username: validUser
+[INFO]: Login button clicked for username: validUser
+[INFO]: Login button clicked
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
